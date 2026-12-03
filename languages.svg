@@ -92,7 +92,7 @@
   </style>
 
   <rect width="100%" height="100%" class="card-bg" />
-  <text x="25" y="30" class="header-title">Lenguajes más usados</text>
+  <text x="25" y="30" class="header-title">Most widely used programming languages</text>
   
       <g class="lang-row" transform="translate(25, 55)">
         <circle cx="6" cy="-4" r="5" fill="#3572A5" />
